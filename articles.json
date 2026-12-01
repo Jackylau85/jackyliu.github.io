@@ -15,19 +15,9 @@
     "description": "Why is an automotive touchscreen different from a normal tablet? Compare vehicle touchscreens and consumer tablets in terms of environment, temperature, vibration, power, EMI, gloves, wet fingers and HMI requirements."
   },
   {
-    "file": "bench-test-vs-installation.html",
-    "title": "Article moved | Jacky Liu",
-    "description": ""
-  },
-  {
     "file": "hdmi-vs-ahd-vehicle-camera-system.html",
     "title": "HDMI vs AHD for Vehicle Camera Systems: What Is the Difference? | Jacky Liu",
     "description": "HDMI vs AHD for vehicle camera systems. Learn how HDMI and AHD differ in signal transmission, system structure, cable requirements, display compatibility and SVM / AVM applications."
-  },
-  {
-    "file": "how-to-choose-vehicle-monitor.html",
-    "title": "Article moved | Jacky Liu",
-    "description": ""
   },
   {
     "file": "monitor-as-hmi-in-svm-system.html",
@@ -55,11 +45,6 @@
     "description": "When does an SVM monitor need touch? Learn how USB touch, UART touch, capacitive touch, glove operation and wet finger operation affect SVM and AVM vehicle monitor design."
   },
   {
-    "file": "why-cables-can-matter-more-than-power-supply.html",
-    "title": "Article moved | Jacky Liu",
-    "description": ""
-  },
-  {
     "file": "why-svm-avm-needs-proper-display-interface.html",
     "title": "Why Does an SVM / AVM System Need a Proper Display Interface? | Jacky Liu",
     "description": "Why does an SVM or AVM system need the right display interface? A practical look at HDMI, AHD, CVBS, USB, signal compatibility, touch control and system architecture."
@@ -70,18 +55,8 @@
     "description": "Why can a vehicle camera image look clear during testing but become noisy, unstable or darker after installation? A practical look at cables, power, grounding, EMI, connectors and installation conditions."
   },
   {
-    "file": "why-vehicle-monitor-has-emi-problems.html",
-    "title": "Article moved | Jacky Liu",
-    "description": ""
-  },
-  {
     "file": "why-vehicle-monitors-use-m12-connectors.html",
     "title": "Why Do Vehicle Monitors Use M12 Connectors? | Jacky Liu",
     "description": "Why do vehicle monitors and camera systems use M12 connectors? Learn how M12 connectors provide reliable locking, vibration resistance, environmental protection, power and signal connectivity for vehicle applications."
-  },
-  {
-    "file": "why-wiring-matters.html",
-    "title": "Article moved | Jacky Liu",
-    "description": ""
   }
 ]
