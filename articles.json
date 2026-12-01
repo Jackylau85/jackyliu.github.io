@@ -16,8 +16,8 @@
   },
   {
     "file": "bench-test-vs-installation.html",
-    "title": "Why Does a Vehicle Monitor Work Perfectly on the Bench but Fail After Installation? | Jacky Liu",
-    "description": "Why can a vehicle monitor work perfectly on the bench but fail after installation? A practical look at power supply, grounding, voltage drop, EMI, wiring and signal compatibility."
+    "title": "Article moved | Jacky Liu",
+    "description": ""
   },
   {
     "file": "hdmi-vs-ahd-vehicle-camera-system.html",
@@ -26,8 +26,8 @@
   },
   {
     "file": "how-to-choose-vehicle-monitor.html",
-    "title": "How to Choose a Vehicle Monitor for SVM / AVM Systems? | Jacky Liu",
-    "description": "A practical guide to choosing a vehicle monitor for SVM and AVM systems, including resolution, input compatibility, brightness, trigger control, touch and installation conditions."
+    "title": "Article moved | Jacky Liu",
+    "description": ""
   },
   {
     "file": "monitor-as-hmi-in-svm-system.html",
@@ -56,8 +56,8 @@
   },
   {
     "file": "why-cables-can-matter-more-than-power-supply.html",
-    "title": "Why Can Cables Matter More Than the Power Supply in a Vehicle Monitor? | Jacky Liu",
-    "description": "In vehicle monitor systems, the power supply is important, but cables, connectors, voltage drop, grounding, shielding and cable routing can sometimes have an even greater impact on system stability."
+    "title": "Article moved | Jacky Liu",
+    "description": ""
   },
   {
     "file": "why-svm-avm-needs-proper-display-interface.html",
@@ -71,8 +71,8 @@
   },
   {
     "file": "why-vehicle-monitor-has-emi-problems.html",
-    "title": "Why Does a Vehicle Monitor Have EMI Problems? | Jacky Liu",
-    "description": "Why do vehicle monitors sometimes experience EMI problems after installation? Learn how power supply, grounding, wiring, switching devices, video cables and vehicle electrical environments affect display stability."
+    "title": "Article moved | Jacky Liu",
+    "description": ""
   },
   {
     "file": "why-vehicle-monitors-use-m12-connectors.html",
@@ -81,7 +81,7 @@
   },
   {
     "file": "why-wiring-matters.html",
-    "title": "Why Wiring Matters in Vehicle Safety Systems | Jacky Liu",
-    "description": "Why wiring, connectors, power supply and signal transmission matter in vehicle safety and camera systems. Practical observations from vehicle electronics applications."
+    "title": "Article moved | Jacky Liu",
+    "description": ""
   }
 ]
